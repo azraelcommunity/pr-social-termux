@@ -1,0 +1,7 @@
+cookies.txt
+.cookies.txt
+*.cookies
+config.json
+.env
+__pycache__/
+*.log
