@@ -1,1 +1,1 @@
-{"batch_max":50,"cookies":"JANGAN isi di sini. Pakai: python pr_social.py setup-cookies","non_watch_first":true,"surfing":false,"wd_method":"USDT BEP20 (verifikasi manual di wallet resmi)","wd_threshold_usd":0.1}
+{"auto_wd":false,"batch_max":50,"cookies":"JANGAN isi di sini. Pakai: python pr_social.py setup-cookies","delay_seconds":5,"non_watch_first":true,"surfing":false,"wd_method":"USDT BEP20 (diverifikasi script dari form wallet resmi; auto_wd aktifkan hanya sesudah 'wd' dry-run lolos)","wd_threshold_usd":0.1}
